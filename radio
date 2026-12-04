@@ -1,9 +1,10 @@
+
 {
   "radios": [
     {
-      "id": "Rádio Tropiacal Outeiro",
-      "name": "Rádio Tropiacal Outeiro",
-      "stream_url": "https://server22.srvsh.com.br:7048/stream",
+      "id": "Radio Tropical Outeiro",
+      "name": "Rádio Tropical Outeiro",
+      "stream_url": "https://stm11.xcast.com.br:11500/stream",
       "logo_url": "https://i.postimg.cc/K8BBh28s/das.png",
       "background_url": "https://i.postimg.cc/tCLKxXBS/fundof.jpg",
       "accent_color": "#f2f2f2",
@@ -36,38 +37,20 @@
           "image_url": "https://i.postimg.cc/rmnQRkWM/imgi-116-c898860df0e01232db3b1a1c941d752f.jpg",
           "link_url": "https://site-do-patrocinador-2.com"
         }
-        
       ],
       "social_icons": [
         {
           "icon": "whatsapp",
           "url": "https://api.whatsapp.com/send?phone=5591988290761"
         },
-{
+        {
           "icon": "whatsapp",
           "url": "https://api.whatsapp.com/send?phone=5591980948544"
         },
-
-{
-          "icon": "instagram",
-          "url": "   "
-        },
-
-{
-          "icon": "youtube",
-          "url": "  "
-        },
-
-{
-          "icon": "tiktok",
-          "url": "   "
-        },
-
-{
+        {
           "icon": "website",
           "url": "https://radiobrisatropical.com.br/"
         },
-
         {
           "icon": "facebook",
           "url": "https://www.facebook.com/Web.Radio.Brisa.Tropical.2024/"
